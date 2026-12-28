@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "maure.notes",
+  "name": "Omanotes",
+  "version": "1.0.0",
+  "author": "maaure",
+  "description": "Minimalist translucent sticky notes pinned over the Omarchy wallpaper across workspaces",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
