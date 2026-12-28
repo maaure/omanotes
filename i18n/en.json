@@ -1,0 +1,16 @@
+{
+  "note.titlePlaceholder": "Quick note",
+  "note.bodyPlaceholder": "Write a note...",
+  "note.add": "New note",
+  "note.delete": "Delete note",
+  "note.collapse": "Collapse note",
+  "note.expand": "Expand note",
+  "note.color": "Change accent color",
+  "note.undo": "Undo",
+  "note.deleted": "Note deleted",
+  "peek.newNote": "New note (Ctrl+N)",
+  "peek.hint": "Drag header to move · Esc to pin back to wallpaper",
+  "peek.hideAll": "Hide",
+  "peek.showAll": "Show",
+  "peek.empty": "Start typing your first note..."
+}

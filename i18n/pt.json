@@ -1,0 +1,16 @@
+{
+  "note.titlePlaceholder": "Nota rápida",
+  "note.bodyPlaceholder": "Escreva uma nota...",
+  "note.add": "Nova nota",
+  "note.delete": "Apagar nota",
+  "note.collapse": "Recolher nota",
+  "note.expand": "Expandir nota",
+  "note.color": "Mudar cor de destaque",
+  "note.undo": "Desfazer",
+  "note.deleted": "Nota apagada",
+  "peek.newNote": "Nova nota (Ctrl+N)",
+  "peek.hint": "Arraste o topo para mover · Esc volta ao papel de parede",
+  "peek.hideAll": "Ocultar",
+  "peek.showAll": "Mostrar",
+  "peek.empty": "Comece a digitar sua primeira nota..."
+}
